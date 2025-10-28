@@ -72,18 +72,8 @@ After launch, Gradio will open a local web interface (usually at `http://127.0.0
 
 ## 💻 Example Usage
 
-- **Input:**
-  ```
-  I have 5 bananas and 7 grapes. I eat 2 bananas and give away 3 grapes. Then I buy a dozen apples and 2 packs of blueberries. Each pack of blueberries contains 25 berries. How many total pieces of fruit do I have at the end?
-  ```
+<img width="1459" height="878" alt="Screenshot 2025-10-28 at 21 25 23" src="https://github.com/user-attachments/assets/79f73d23-5b30-4457-87df-2f1cc634e2ec" />
 
-- **Output (example):**
-  ```
-  You started with 5 bananas + 7 grapes = 12 fruits.
-  After eating and giving away: 3 bananas + 4 grapes = 7 fruits.
-  Adding 12 apples + 50 blueberries = 62 fruits.
-  Total = 69 fruits.
-  ```
 
 ---
 
